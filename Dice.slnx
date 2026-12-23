@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Dice/Dice.vcxproj" Id="5b22c584-1370-4853-b386-3f5ec5f5673c" />
+</Solution>
